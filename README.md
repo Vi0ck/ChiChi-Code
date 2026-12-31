@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="[assets/logo.svg](https://i.postimg.cc/6qYj5k6t/logo.jpg)" width="120" alt="Logo de ChiChi Code">
+<img src="https://i.postimg.cc/6qYj5k6t/logo.jpg" width="120" alt="Logo de ChiChi Code">
 
 # ChiChi Code
 
