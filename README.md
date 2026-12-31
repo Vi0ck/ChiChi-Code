@@ -10,7 +10,7 @@
 ![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
 [![Discord](https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/XGDr2QcvKw)
 [![Estrellas](https://img.shields.io/github/stars/Vi0ck/ChiChi-Code?style=for-the-badge&color=000000&logo=github)](https://github.com/Vi0ck/ChiChi-Code/stargazers)
-[![Web Oficial](https://img.shields.io/badge/Web%20Oficial-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tu-dominio.com)
+[![Web Oficial](https://img.shields.io/badge/Web%20Oficial-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vi0ck.github.io/ChiChiCode-Pg/)
 
 
 <img src="https://i.postimg.cc/yxVpK1HW/captura.png" alt="Captura de ChiChi Code">
