@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.svg" width="120" alt="Logo de ChiChi Code">
+<img src="[assets/logo.svg](https://i.postimg.cc/6qYj5k6t/logo.jpg)" width="120" alt="Logo de ChiChi Code">
 
 # ChiChi Code
 
@@ -11,7 +11,7 @@
 [![Discord](https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/XGDr2QcvKw)
 [![Estrellas](https://img.shields.io/github/stars/Vi0ck/ChiChi-Code?style=for-the-badge&color=000000&logo=github)](https://github.com/Vi0ck/ChiChi-Code/stargazers)
 
-<img src="assets/captura.png" alt="Captura de ChiChi Code">
+<img src="https://i.postimg.cc/yxVpK1HW/captura.png" alt="Captura de ChiChi Code">
 
 </div>
 
